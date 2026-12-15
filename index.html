@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Attention Trap</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <a class="brand" href="#home">attention<span>.</span></a>
+    <span class="header-note">An interactive digital media experiment</span>
+    <a href="#about">About the project</a>
+</header>
+
+<section class="hero" id="home">
+    <p class="eyebrow">COMM2754 / DIGITAL MEDIA EXPERIMENT</p>
+    <h1>The Attention<br><em>Trap.</em></h1>
+    <p class="intro">
+        One feed. Two different designs.
+        Explore how social media interfaces shape the way
+        we spend our time and interact with content.
+    </p>
+    <a class="hero-link" href="#experiment">Explore the experiment ↓</a>
+</section>
+
+<main id="experiment" class="workspace">
+
+    <aside class="controls">
+        <p class="eyebrow">01 / EXPERIMENT</p>
+        <h2>Choose your feed</h2>
+        <p>Experience both modes and compare your browsing behaviour.</p>
+
+        <button class="mode-button active" data-mode="engagement">
+            <strong>Engagement Mode</strong>
+            <small>Continuous scrolling and visible popularity counts.</small>
+        </button>
+
+        <button class="mode-button" data-mode="mindful">
+            <strong>Mindful Mode</strong>
+            <small>A finite feed with a clear stopping point.</small>
+        </button>
+
+        <button id="start" class="primary">Start session</button>
+        <button id="stop" class="secondary" disabled>End session</button>
+
+        <p class="small-note">
+            Each session lasts a maximum of 2 minutes.
+            You can stop at any time.
+        </p>
+    </aside>
+
+    <section class="feed-panel">
+        <div class="feed-header">
+            <strong>For you</strong>
+            <span id="mode-label">Engagement Mode</span>
+        </div>
+
+        <div id="feed" tabindex="0" aria-label="Simulated social media feed">
+            <div class="empty-state">
+                <span class="large-symbol">∞</span>
+                <h2>Ready to explore?</h2>
+                <p>Select a mode and start your session.</p>
+            </div>
+        </div>
+
+        <div id="feed-status" aria-live="polite">
+            Waiting to start
+        </div>
+    </section>
+
+    <aside class="dashboard">
+        <p class="eyebrow">02 / LIVE DATA</p>
+        <h2>Your attention</h2>
+
+        <div class="stat">
+            <span>Time spent</span>
+            <strong id="timer">00:00</strong>
+        </div>
+
+        <div class="stat">
+            <span>Posts viewed</span>
+            <strong id="view-count">0</strong>
+        </div>
+
+        <div class="stat">
+            <span>Posts liked</span>
+            <strong id="like-count">0</strong>
+        </div>
+
+        <div class="session-progress">
+            <span>Session time limit</span>
+            <progress id="time-progress" max="120" value="0"></progress>
+        </div>
+
+        <p class="small-note">
+            Your activity is processed locally.
+            No personal information is collected.
+        </p>
+    </aside>
+
+</main>
+
+<section class="comparison" id="results">
+    <p class="eyebrow">03 / REFLECTION</p>
+    <h2>Same content. Different design.</h2>
+    <p>Complete a session in each mode to compare your activity.</p>
+
+    <div id="comparison-data">
+        <p class="small-note">No completed sessions yet.</p>
+    </div>
+
+    <button id="reset" class="secondary">Reset experiment</button>
+</section>
+
+<section class="about" id="about">
+    <p class="eyebrow">04 / CRITICAL CONTEXT</p>
+    <h2>Who controls your attention?</h2>
+
+    <div class="about-grid">
+        <article>
+            <h3>01. Infinite scrolling</h3>
+            <p>
+                Continuous feeds remove natural stopping points.
+                This design may encourage users to continue
+                browsing without making a deliberate decision.
+            </p>
+        </article>
+
+        <article>
+            <h3>02. Social validation</h3>
+            <p>
+                Visible popularity counts can influence how
+                users perceive content. This simulator uses
+                fictional likes to represent this design feature.
+            </p>
+        </article>
+
+        <article>
+            <h3>03. User autonomy</h3>
+            <p>
+                A finite feed provides a clear stopping point.
+                Alternative interface designs can give users
+                more opportunities to decide when to stop.
+            </p>
+        </article>
+    </div>
+
+    <h3>Limitations</h3>
+    <p>
+        This project is an educational simulation, not a clinical
+        assessment of social media addiction. The two modes change
+        several design features together. Differences in browsing
+        behaviour cannot establish causation or isolate the effect
+        of an individual feature.
+    </p>
+    <p>
+        The feed uses a small collection of repeated photographs,
+        fictional accounts and simulated popularity counts.
+        Session results describe individual browsing activity only.
+    </p>
+</section>
+
+<footer>
+    <p>The Attention Trap — Programming for Digital Media</p>
+    <a href="sources.txt">Image sources</a>
+</footer>
+
+</body>
+</html>
